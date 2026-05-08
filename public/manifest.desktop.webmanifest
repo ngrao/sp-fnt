@@ -1,0 +1,7 @@
+{
+  "name": "SamePage",
+  "short_name": "SamePage",
+  "start_url": "/",
+  "scope": "/",
+  "display": "browser"
+}

@@ -1,0 +1,21 @@
+{
+  "name": "SamePage",
+  "short_name": "SP",
+  "start_url": "/?source=pwa",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#020617",
+  "theme_color": "#0f172a",
+  "icons": [
+    {
+      "src": "/images/SPLogo.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "/images/SPLogo.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}

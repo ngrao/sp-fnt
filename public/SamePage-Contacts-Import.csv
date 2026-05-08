@@ -1,0 +1,6 @@
+Address,Postal Address,Strata Plan,Invoice Frequency,CC Invoices To,Contact First Name,Contact Last Name,Contact Email,Contact Phone,Contact Role,Unit Number,Service,Organisation,Property Type
+"121 Example St, Sydney, NSW 2000","PO Box 55, Sydney, NSW 2000",SP12345,Monthly,admin@example.com,John,Smith,john.smith@example.com,0412345678,Owner,101,Air Conditioning,ABC Strata Management,Strata Plan
+"456 Main Road, Melbourne, VIC 3000","PO Box 100, Melbourne, VIC 3000",SP67890,Fortnightly,finance@example.com,Sarah,Johnson,sarah.j@example.com,0423456789,Tenant,202,Electrical,XYZ Property Services,Building
+"789 Park Avenue, Brisbane, QLD 4000","789 Park Avenue, Brisbane, QLD 4000",SP11111,Weekly,accounts@example.com,Michael,Brown,michael.b@example.com,0434567890,Manager,301,Appliances,Property Solutions Ltd,Community Title
+"321 Beach Road, Perth, WA 6000","PO Box 200, Perth, WA 6000",SP22222,Monthly,billing@example.com,Emma,Wilson,emma.w@example.com,0445678901,Owner,405,Available,Coastal Property Management,Single Plan
+"555 River Street, Adelaide, SA 5000","555 River Street, Adelaide, SA 5000",SP33333,Daily,invoices@example.com,James,Taylor,james.t@example.com,0456789012,Committee Member,506,Bins Out,River Property Group,Company
